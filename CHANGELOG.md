@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-05)
+## Unreleased (2026-12-17)
 
 <section class="features">
 
@@ -51,6 +51,11 @@ This release closes the following issue:
 
 <details>
 
+-   [`9f0cc48`](https://github.com/stdlib-js/stdlib/commit/9f0cc481a9593402f725b341890435566eb0d98d) - **docs:** improve doctests for complex number instances in `complex/float32/base/add` [(#17515)](https://github.com/stdlib-js/stdlib/pull/17515) _(by Deepak Meena)_
+-   [`21b2ffc`](https://github.com/stdlib-js/stdlib/commit/21b2ffc5b5f26f9c98918bd6d870501a5f87f44b) - **docs:** improve doctests for complex number instances in `complex/float32/base/scale` [(#17415)](https://github.com/stdlib-js/stdlib/pull/17415) _(by Aniket Rana)_
+-   [`6061066`](https://github.com/stdlib-js/stdlib/commit/606106681a78b03fcc7ad4a9eeb24c0afec15bb9) - **bench:** add missing `time.h` includes to C benchmarks [(#17299)](https://github.com/stdlib-js/stdlib/pull/17299) _(by Philipp Burckhardt)_
+-   [`b9aef60`](https://github.com/stdlib-js/stdlib/commit/b9aef606ef1291245eebca2389586e29704437f0) - **refactor:** use `constants/float32/nan` in `complex/float32/base/div` [(#16856)](https://github.com/stdlib-js/stdlib/pull/16856) _(by Kartik)_
+-   [`5427b02`](https://github.com/stdlib-js/stdlib/commit/5427b02db89c96e0dccadc74e2b3e372247a1992) - **docs:** improve doctests for complex number instances [(#16532)](https://github.com/stdlib-js/stdlib/pull/16532) _(by Mustansir-06)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`3d19e26`](https://github.com/stdlib-js/stdlib/commit/3d19e26c5ac90f6e1902ee773e06728fe7d0ec6d) - **chore:** clean-up [(#13914)](https://github.com/stdlib-js/stdlib/pull/13914) _(by Philipp Burckhardt)_
 -   [`59e0278`](https://github.com/stdlib-js/stdlib/commit/59e02788851cc22cc83595c34275d268f6f68c90) - **feat:** update `complex/float32/base` TypeScript declarations [(#13931)](https://github.com/stdlib-js/stdlib/pull/13931) _(by stdlib-bot)_
@@ -84,11 +89,15 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 7 people contributed to this release. Thank you to the following contributors:
+A total of 11 people contributed to this release. Thank you to the following contributors:
 
 -   Abdul Kaium
+-   Aniket Rana
 -   Athan Reines
+-   Deepak Meena
 -   Karan Anand
+-   Kartik
+-   Mustansir-06
 -   Philipp Burckhardt
 -   Pratik
 -   Sachin Pangal
